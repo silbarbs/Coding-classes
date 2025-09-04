@@ -1,0 +1,16 @@
+.container {
+    height: 100%;
+    width: 100%;
+    background-color: chocolate; 
+
+}
+
+.drinks{
+    background-color: blueviolet;
+    color:bisque;
+}
+
+.title{
+    background-color: antiquewhite
+    color(srgb-linear red green blue);
+}
